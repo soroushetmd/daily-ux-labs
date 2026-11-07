@@ -1,0 +1,8 @@
+{
+  "name": "quote-race-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test quote-engine.test.mjs", "serve": "python3 -m http.server 8000" },
+  "engines": { "node": ">=20" }
+}

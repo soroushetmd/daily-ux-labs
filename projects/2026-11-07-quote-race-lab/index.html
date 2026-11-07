@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quote Race Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#lab">Skip to quote lab</a>
+  <header>
+    <div class="shell">
+      <p class="kicker">Web reliability · async interaction UX</p>
+      <h1>The newest choice<br><em>must win.</em></h1>
+      <p class="lede">A small experiment in preventing stale network responses from overwriting the price for a newer quantity.</p>
+    </div>
+  </header>
+  <main class="shell" id="lab">
+    <section class="setup" aria-labelledby="setup-title">
+      <div><p class="step">01 · Configure</p><h2 id="setup-title">Request a quote</h2></div>
+      <div class="controls">
+        <label>Quantity<input id="quantity" type="number" min="1" max="12" step="1" value="1" inputmode="numeric"></label>
+        <label>Delay pattern<select id="delay-mode"><option value="out-of-order">Predictable race</option><option value="random">Random latency</option></select></label>
+      </div>
+    </section>
+    <section class="quote" aria-labelledby="quote-title">
+      <div><p class="step">02 · Result</p><h2 id="quote-title">Current quote</h2></div>
+      <div class="price"><strong id="total">—</strong><span id="item-count">—</span></div>
+      <p id="status" role="status" aria-live="polite">Loading quote…</p>
+      <button id="replay" type="button">Replay 1 → 2 item race</button>
+    </section>
+    <section aria-labelledby="events-title">
+      <p class="step">03 · Inspect</p><h2 id="events-title">Request timeline</h2>
+      <ol id="events" class="events" aria-label="Newest request events first"></ol>
+    </section>
+    <aside><strong>Why this matters</strong><p>A loading label can say “2 items” while a late one-item response replaces the total. This prototype aborts superseded work and also checks a monotonically increasing request version before committing UI state.</p></aside>
+  </main>
+  <footer class="shell">Designed and engineered by <strong>Soroush Etemadfar</strong>.</footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>
