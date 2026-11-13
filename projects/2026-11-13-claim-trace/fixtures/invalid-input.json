@@ -1,0 +1,5 @@
+{
+  "title": "Invalid reference example",
+  "evidence": [],
+  "claims": [{ "id": "C-1", "text": "Untraceable reference", "evidence_ids": ["E-missing"] }]
+}

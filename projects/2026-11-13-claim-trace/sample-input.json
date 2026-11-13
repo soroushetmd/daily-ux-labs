@@ -1,0 +1,16 @@
+{
+  "title": "Synthetic support assistant summary",
+  "max_evidence_age_days": 90,
+  "evidence": [
+    { "id": "E-101", "title": "Current help-centre review", "observed_at": "2026-11-02", "stance": "supports", "note": "The fictional help page lists email and chat support." },
+    { "id": "E-102", "title": "Synthetic desktop walkthrough", "observed_at": "2026-11-04", "stance": "supports", "note": "A test account displayed the export control in settings." },
+    { "id": "E-103", "title": "Synthetic mobile counter-example", "observed_at": "2026-11-05", "stance": "contradicts", "note": "The export control was not present in the fictional mobile flow." },
+    { "id": "E-104", "title": "Archived policy snapshot", "observed_at": "2026-04-10", "stance": "supports", "note": "An old fictional policy mentioned a 24-hour response target." }
+  ],
+  "claims": [
+    { "id": "C-201", "text": "Users can contact support by email or chat.", "evidence_ids": ["E-101"] },
+    { "id": "C-202", "text": "Account data export is available on every device.", "evidence_ids": ["E-102", "E-103"] },
+    { "id": "C-203", "text": "Support replies within 24 hours.", "evidence_ids": ["E-104"] },
+    { "id": "C-204", "text": "The assistant resolves every billing issue automatically.", "evidence_ids": [] }
+  ]
+}
