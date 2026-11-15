@@ -8,6 +8,7 @@ Each project starts with a focused user problem and includes a working prototype
 
 | Date | Project | Focus | Stack |
 | --- | --- | --- | --- |
+| 2026-11-15 | [Save State Recovery Lab](projects/2026-11-15-save-state-recovery-lab/) | Game UX · resilient checkpoint recovery | HTML · CSS · JavaScript · Node tests |
 | 2026-11-13 | [Claim Trace](projects/2026-11-13-claim-trace/) | Human–AI interaction · evidence traceability | Python · JSON · HTML · unittest |
 | 2026-11-07 | [Quote Race Lab](projects/2026-11-07-quote-race-lab/) | Web product reliability · async state integrity | HTML · CSS · JavaScript · Node tests |
 | 2026-11-05 | [Focus Flow Contract](projects/2026-11-05-focus-flow-contract/) | Accessibility engineering · focus handoff contracts | TypeScript · Node.js · JSON · HTML |
