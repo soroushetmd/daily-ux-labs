@@ -1,0 +1,5 @@
+id,label,field,operation,expected,pass_text,fail_text,next_action
+R-101,Age requirement,age,at_least,18,The entered age meets the fictional minimum.,The entered age is below the fictional minimum.,Confirm the date of birth before submitting.
+R-102,Current city program area,lives_in_area,equals,yes,The answer places the applicant inside the fictional service area.,The answer places the applicant outside the fictional service area.,Review the fictional service-area map or contact a caseworker.
+R-103,Household income ceiling,household_income,at_most,65000,The entered income is within the fictional ceiling.,The entered income is above the fictional ceiling.,Check which income sources the fictional program counts.
+R-104,Primary residence confirmation,primary_residence,equals,yes,The home is identified as the primary residence.,The home is not identified as the primary residence.,Review the fictional residence definition before continuing.
