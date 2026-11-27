@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Listing Change Receipt</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div><p class="eyebrow">Marketplace UX · decision continuity</p><h1>Listing Change<br>Receipt</h1></div>
+      <p class="lede">See what changed after you saved a listing—before an updated price, delayed date, or removed amenity quietly changes your decision.</p>
+    </header>
+
+    <section class="listing" aria-labelledby="listing-title">
+      <div><p class="eyebrow">Synthetic demonstration</p><h2 id="listing-title"></h2><p id="location" class="muted"></p></div>
+      <dl class="timestamps">
+        <div><dt>Saved</dt><dd><time id="saved-at"></time></dd></div>
+        <div><dt>Checked</dt><dd><time id="checked-at"></time></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="summary-title">
+      <div class="section-title"><div><p class="eyebrow">At a glance</p><h2 id="summary-title">Decision impact</h2></div><button id="download" type="button">Print receipt</button></div>
+      <div class="metrics">
+        <article><strong id="count"></strong><span>changes found</span></article>
+        <article><strong id="material"></strong><span>material changes</span></article>
+        <article><strong id="delta"></strong><span>monthly total difference</span></article>
+        <article><strong id="unchanged"></strong><span>details unchanged</span></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="changes-title">
+      <div class="section-title"><div><p class="eyebrow">Before and after</p><h2 id="changes-title">Change ledger</h2></div><p class="legend"><span></span>Material to cost, timing, or policy</p></div>
+      <div id="changes" class="changes"></div>
+    </section>
+
+    <aside>
+      <strong>Prototype boundary</strong>
+      <p>This page uses invented listing data. It does not scrape a marketplace, verify landlord claims, recommend a property, or represent a completed transaction.</p>
+    </aside>
+  </main>
+  <footer>Designed and engineered by <strong>Soroush Etemadfar</strong>.</footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>

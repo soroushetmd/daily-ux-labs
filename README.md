@@ -8,6 +8,7 @@ Each project starts with a focused user problem and includes a working prototype
 
 | Date | Project | Focus | Stack |
 | --- | --- | --- | --- |
+| 2026-11-27 | [Listing Change Receipt](projects/2026-11-27-listing-change-receipt/) | Marketplace UX · transparent listing changes | HTML · CSS · JavaScript · Node tests |
 | 2026-11-26 | [Service Decision Trace](projects/2026-11-26-service-decision-trace/) | Public-service UX · explainable eligibility decisions | C++17 · CSV · HTML · tests |
 | 2026-11-15 | [Save State Recovery Lab](projects/2026-11-15-save-state-recovery-lab/) | Game UX · resilient checkpoint recovery | HTML · CSS · JavaScript · Node tests |
 | 2026-11-13 | [Claim Trace](projects/2026-11-13-claim-trace/) | Human–AI interaction · evidence traceability | Python · JSON · HTML · unittest |
