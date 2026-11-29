@@ -1,0 +1,10 @@
+[project]
+name = "queue-delay-atlas"
+version = "1.0.0"
+description = "Dependency-free active-versus-waiting queue visualization"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.unittest]
+start-directory = "."
+pattern = "test_*.py"

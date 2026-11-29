@@ -1,0 +1,6 @@
+item_id,label,stage,mode,started_at,ended_at,note
+Q-104,Sensor inspection,Intake,active,2026-11-29T08:00:00-05:00,2026-11-29T08:18:00-05:00,Fictional intake record created.
+Q-104,Sensor inspection,Parts confirmation,waiting,2026-11-29T08:18:00-05:00,2026-11-29T09:22:00-05:00,Waiting for a synthetic inventory response.
+Q-104,Sensor inspection,Technical review,active,2026-11-29T09:22:00-05:00,2026-11-29T09:48:00-05:00,Fictional technical notes reviewed.
+Q-207,Door alignment check,Intake,active,2026-11-29T08:35:00-05:00,2026-11-29T08:47:00-05:00,Synthetic request categorized.
+Q-207,Door alignment check,Access window,waiting,2026-11-29T08:47:00-05:00,,Waiting event remains open at report time.
