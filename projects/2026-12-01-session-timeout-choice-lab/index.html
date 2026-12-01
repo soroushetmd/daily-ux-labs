@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Session Timeout Choice Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">Accessibility · web product resilience</p>
+      <h1>Session Timeout<br>Choice Lab</h1>
+      <p class="lede">A transparent timeout pattern that warns before expiry, offers a real choice, and keeps a fictional draft recoverable.</p>
+    </header>
+
+    <section class="workspace" aria-labelledby="form-title">
+      <div class="session-bar">
+        <div><span>Demo session</span><strong id="timer">1:30</strong></div>
+        <progress id="progress" max="100" value="100">100%</progress>
+        <span id="status" class="status">active</span>
+      </div>
+
+      <div class="form-area">
+        <div>
+          <p class="eyebrow">Fictional application</p>
+          <h2 id="form-title">Community Workshop pass</h2>
+          <label for="draft">Why would you like to participate?</label>
+          <textarea id="draft" rows="7"></textarea>
+          <p class="hint">This prototype keeps the draft only in page memory. It does not submit or store personal information.</p>
+        </div>
+        <aside class="controls" aria-label="Demo controls">
+          <h2>Test the state</h2>
+          <p>Let the timer run or move it forward manually.</p>
+          <button id="advance" type="button">Advance 10 seconds</button>
+          <button id="end" class="quiet" type="button">End session now</button>
+          <dl><div><dt>Extensions used</dt><dd id="extension-count">0</dd></div><div><dt>Draft handling</dt><dd>Preserved</dd></div></dl>
+        </aside>
+      </div>
+
+      <section id="warning" class="notice warning" aria-labelledby="warning-title" hidden>
+        <div><p class="eyebrow">Action needed</p><h2 id="warning-title">Your session will end soon</h2><p>Extend the session for 60 seconds or end it now. Your draft will not be erased in this demonstration.</p></div>
+        <button id="extend" type="button">Extend session</button>
+      </section>
+
+      <section id="expired" class="notice expired" aria-labelledby="expired-title" hidden>
+        <div><p class="eyebrow">Session expired</p><h2 id="expired-title">Your draft is still here</h2><p id="preserved" class="draft-preview"></p></div>
+        <button id="recover" type="button">Recover draft</button>
+      </section>
+
+      <section id="ended" class="notice ended" aria-labelledby="ended-title" hidden>
+        <div><p class="eyebrow">Session ended</p><h2 id="ended-title">You chose to leave</h2><p>The draft remains visible in this prototype so the outcome is reversible.</p></div>
+        <button id="restart" type="button">Start a new session</button>
+      </section>
+      <p id="announcement" class="sr-only" role="status" aria-live="assertive"></p>
+    </section>
+
+    <aside class="boundary"><strong>Prototype boundary</strong><p>The timer is deliberately short for demonstration. This page does not provide authentication, security controls, persistence, or compliance certification.</p></aside>
+  </main>
+  <footer>Designed and engineered by <strong>Soroush Etemadfar</strong>.</footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>
