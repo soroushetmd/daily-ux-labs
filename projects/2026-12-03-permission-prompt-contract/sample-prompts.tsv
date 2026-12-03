@@ -1,0 +1,5 @@
+id	permission	purpose	trigger	fallback	revoke_path
+P-101	Camera	Scan a fictional equipment label	user-action	Enter the label manually	Settings > Privacy > Camera
+P-102	Location	Show nearby fictional pickup points	launch	Search by postal code	Settings > Privacy > Location
+P-103	Notifications		contextual	Check updates in the inbox	
+P-104	Microphone	Attach a short fictional voice note	user-action	Type a note instead	Settings > Privacy > Microphone

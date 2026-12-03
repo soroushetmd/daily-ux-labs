@@ -8,6 +8,7 @@ Each project starts with a focused user problem and includes a working prototype
 
 | Date | Project | Focus | Stack |
 | --- | --- | --- | --- |
+| 2026-12-03 | [Permission Prompt Contract](projects/2026-12-03-permission-prompt-contract/) | Developer tool · privacy UX contracts | C11 · TSV · HTML · tests |
 | 2026-12-01 | [Session Timeout Choice Lab](projects/2026-12-01-session-timeout-choice-lab/) | Accessibility · resilient session expiry | HTML · CSS · JavaScript · Node tests |
 | 2026-11-29 | [Queue Delay Atlas](projects/2026-11-29-queue-delay-atlas/) | Information visualization · operations UX | Python · CSV · HTML · unittest |
 | 2026-11-27 | [Listing Change Receipt](projects/2026-11-27-listing-change-receipt/) | Marketplace UX · transparent listing changes | HTML · CSS · JavaScript · Node tests |
