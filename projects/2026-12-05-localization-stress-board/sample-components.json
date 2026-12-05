@@ -1,0 +1,7 @@
+[
+  {"component": "Primary button", "text": "Continue", "max_chars": 18},
+  {"component": "Payment status badge", "text": "Payment pending", "max_chars": 18},
+  {"component": "Empty-state action", "text": "Browse available pickup windows", "max_chars": 36},
+  {"component": "Compact navigation item", "text": "Account preferences", "max_chars": 16},
+  {"component": "Destructive dialog action", "text": "Delete this saved route", "max_chars": 18}
+]

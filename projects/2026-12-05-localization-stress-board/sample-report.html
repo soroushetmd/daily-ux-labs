@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Localization Stress Board</title><style>
+:root{--ink:#17201d;--muted:#58635f;--paper:#edf0ea;--card:#fff;--line:#bdc7c0;--safe:#1d6b50;--review:#9a6100;--high:#a53e4f;--accent:#315bb4}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main,footer{width:min(1120px,calc(100% - 2rem));margin:auto}main{padding:4rem 0 2rem}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.12em;text-transform:uppercase}h1{max-width:10ch;margin:.3rem 0;font:700 clamp(3.5rem,10vw,7.5rem)/.82 Georgia,serif;letter-spacing:-.06em}.lede{max-width:64ch;color:var(--muted);font-size:1.08rem}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin:2rem 0;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}.metrics div{padding:1.2rem;background:var(--card)}.metrics strong,.metrics span{display:block}.metrics strong{font-size:2rem}.metrics span{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.card{padding:1.3rem;border:1px solid var(--line);border-top:7px solid var(--safe);border-radius:16px;background:var(--card);overflow-wrap:anywhere}.card.review-wrapping{border-top-color:var(--review)}.card.high-pressure{border-top-color:var(--high)}.card header{display:flex;justify-content:space-between;gap:1rem}.card header p,.card header strong{margin:0;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase}.card header p{color:var(--muted)}.card h2{font-size:1.45rem}dl div{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-top:1px solid var(--line)}dt{font-weight:700}dd{margin:0;color:var(--muted)}section{padding:.2rem 0}section h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}section p{min-height:3rem;padding:.75rem;background:#f5f6f2;border-radius:8px}aside{margin:1rem 0;padding:1rem 1.2rem;border-left:5px solid var(--accent);background:#dfe6f5}aside p{margin:.25rem 0;color:var(--muted)}footer{padding:1rem 0 3rem;color:var(--muted)}:focus-visible{outline:3px solid var(--review);outline-offset:3px}@media(max-width:760px){.grid{grid-template-columns:1fr}}@media(max-width:520px){.metrics{grid-template-columns:1fr}.card header,dl div{display:block}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body><main><p class="eyebrow">Design systems · global UX</p><h1>Localization Stress Board</h1><p class="lede">A structural review of how fictional interface copy behaves when it expands or changes direction. It exposes pressure without pretending to provide a real translation.</p>
+<div class="metrics"><div><strong>1</strong><span>within contract</span></div><div><strong>2</strong><span>review wrapping</span></div><div><strong>2</strong><span>high pressure</span></div></div>
+<section class="grid" aria-label="Localization stress reviews"><article class="card within-contract">
+<header><p>Primary button</p><strong>Within contract</strong></header>
+<h2>Continue</h2>
+<dl><div><dt>Contract</dt><dd>18 characters</dd></div><div><dt>Stress load</dt><dd>11 characters · 0.61×</dd></div></dl>
+<section><h3>Expanded copy</h3><p>Continue ·l</p></section>
+<section dir="rtl" lang="ar"><h3>RTL pseudo-copy</h3><p>⁧ǝuuıʇuoƆ⁩</p></section>
+</article><article class="card review-wrapping">
+<header><p>Payment status badge</p><strong>Review wrapping</strong></header>
+<h2>Payment pending</h2>
+<dl><div><dt>Contract</dt><dd>18 characters</dd></div><div><dt>Stress load</dt><dd>21 characters · 1.17×</dd></div></dl>
+<section><h3>Expanded copy</h3><p>Payment pending ·loca</p></section>
+<section dir="rtl" lang="ar"><h3>RTL pseudo-copy</h3><p>⁧ƃuıpuǝp ʇuǝɯʎɐꓒ⁩</p></section>
+</article><article class="card review-wrapping">
+<header><p>Empty-state action</p><strong>Review wrapping</strong></header>
+<h2>Browse available pickup windows</h2>
+<dl><div><dt>Contract</dt><dd>36 characters</dd></div><div><dt>Stress load</dt><dd>43 characters · 1.19×</dd></div></dl>
+<section><h3>Expanded copy</h3><p>Browse available pickup windows ·local ·loc</p></section>
+<section dir="rtl" lang="ar"><h3>RTL pseudo-copy</h3><p>⁧sʍopuıʍ puʞɔıp ǝlqɐlıɐʌɐ ǝsʍoɹᗺ⁩</p></section>
+</article><article class="card high-pressure">
+<header><p>Compact navigation item</p><strong>High pressure</strong></header>
+<h2>Account preferences</h2>
+<dl><div><dt>Contract</dt><dd>16 characters</dd></div><div><dt>Stress load</dt><dd>27 characters · 1.69×</dd></div></dl>
+<section><h3>Expanded copy</h3><p>Account preferences ·local </p></section>
+<section dir="rtl" lang="ar"><h3>RTL pseudo-copy</h3><p>⁧sǝɔuǝɹǝɟǝɹp ʇuuoɔɔ∀⁩</p></section>
+</article><article class="card high-pressure">
+<header><p>Destructive dialog action</p><strong>High pressure</strong></header>
+<h2>Delete this saved route</h2>
+<dl><div><dt>Contract</dt><dd>18 characters</dd></div><div><dt>Stress load</dt><dd>32 characters · 1.78×</dd></div></dl>
+<section><h3>Expanded copy</h3><p>Delete this saved route ·local ·</p></section>
+<section dir="rtl" lang="ar"><h3>RTL pseudo-copy</h3><p>⁧ǝʇuoɹ pǝʌɐs sıɥʇ ǝʇǝlǝᗡ⁩</p></section>
+</article></section>
+<aside><strong>Prototype boundary</strong><p>Character budgets are design-review inputs, not proof of visual fit. Real localization still requires translators, representative content, font checks, and testing in the product.</p></aside>
+</main><footer>Designed and engineered by <strong>Soroush Etemadfar</strong>.</footer></body></html>
