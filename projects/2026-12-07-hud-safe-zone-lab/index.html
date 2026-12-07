@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HUD Safe-Zone Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">Game UX · adaptive HUD review</p>
+      <h1>HUD Safe-Zone Lab</h1>
+      <p>Stress-test a fictional HUD across screen shapes, safe margins, and larger interface text—without hiding what needs review.</p>
+    </header>
+
+    <section class="workspace" aria-label="HUD review workspace">
+      <form class="controls">
+        <h2>Review conditions</h2>
+        <label>Screen shape
+          <select name="ratio">
+            <option value="16:9">16:9 · standard</option>
+            <option value="21:9">21:9 · ultrawide</option>
+            <option value="4:3">4:3 · compact</option>
+          </select>
+        </label>
+        <label for="margin">Safe margin <output id="margin-output" for="margin">5%</output></label>
+        <input id="margin" name="margin" type="range" min="3" max="12" value="5">
+        <label for="text-scale">Interface text scale <output id="scale-output" for="text-scale">100%</output></label>
+        <input id="text-scale" name="textScale" type="range" min="100" max="180" step="10" value="100">
+        <label class="check"><input name="simplified" type="checkbox"> Critical HUD only</label>
+        <p class="note">All positions and content are fictional. This tool supports review; it does not certify platform compliance.</p>
+      </form>
+
+      <section class="preview" aria-label="HUD preview">
+        <div id="viewport" class="viewport">
+          <div class="scene" aria-hidden="true"><span>FICTIONAL PLAY SPACE</span></div>
+          <div id="safe-zone" class="safe-zone" aria-hidden="true"></div>
+          <div id="hud" class="hud" aria-hidden="true"></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="report" aria-labelledby="report-title">
+      <div><p class="eyebrow">Structural review</p><h2 id="report-title">What stays readable?</h2></div>
+      <div class="metrics" aria-label="Review summary">
+        <p><strong id="inside-count">0</strong><span>Inside</span></p>
+        <p><strong id="review-count">0</strong><span>Review</span></p>
+        <p><strong id="collision-count">0</strong><span>Collisions</span></p>
+      </div>
+      <p id="announcement" class="sr-only" aria-live="polite"></p>
+      <ul id="results" class="results"></ul>
+    </section>
+
+    <aside><strong>Prototype boundary</strong><p>Production HUD validation still needs target hardware, platform guidance, representative gameplay, localization, motion, contrast, and assistive-technology testing.</p></aside>
+  </main>
+  <footer>Designed and engineered by <strong>Soroush Etemadfar</strong>.</footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>
