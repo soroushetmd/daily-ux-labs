@@ -1,0 +1,5 @@
+[
+  {"suggestion_id": "S-101", "decision": "accepted", "final_text": "The request is approved for immediate processing.", "reason": "Matches the fictional source record.", "reviewer": "Soroush Etemadfar"},
+  {"suggestion_id": "S-102", "decision": "edited", "final_text": "Your delivery is expected today between 3:00 and 5:00 PM.", "reason": "The fictional source provides a time window, not an exact arrival.", "reviewer": "Soroush Etemadfar"},
+  {"suggestion_id": "S-103", "decision": "rejected", "final_text": "", "reason": "The fictional evidence does not identify a cause.", "reviewer": "Soroush Etemadfar"}
+]

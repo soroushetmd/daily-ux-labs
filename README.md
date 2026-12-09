@@ -8,6 +8,7 @@ Each project starts with a focused user problem and includes a working prototype
 
 | Date | Project | Focus | Stack |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Human Override Ledger](projects/2026-12-09-human-override-ledger/) | Human–AI interaction · accountable review | Python · SQLite · JSON · HTML |
 | 2026-12-07 | [HUD Safe-Zone Lab](projects/2026-12-07-hud-safe-zone-lab/) | Game UX · adaptive HUD review | HTML · CSS · JavaScript · Node tests |
 | 2026-12-05 | [Localization Stress Board](projects/2026-12-05-localization-stress-board/) | Design systems · global UX resilience | Python · JSON · HTML · unittest |
 | 2026-12-03 | [Permission Prompt Contract](projects/2026-12-03-permission-prompt-contract/) | Developer tool · privacy UX contracts | C11 · TSV · HTML · tests |

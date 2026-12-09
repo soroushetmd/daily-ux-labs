@@ -1,0 +1,6 @@
+[
+  {"id": "S-101", "task": "Summarize a fictional service request", "proposal": "The request is approved for immediate processing."},
+  {"id": "S-102", "task": "Write a fictional delivery update", "proposal": "Your delivery will arrive today at 3:00 PM."},
+  {"id": "S-103", "task": "Suggest a fictional support reply", "proposal": "The issue was caused by an incorrect account setting."},
+  {"id": "S-104", "task": "Draft a fictional reminder", "proposal": "Remember to submit the form before Friday."}
+]
