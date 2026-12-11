@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketplace Return Router</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">Marketplace UX · explainable handoffs</p>
+      <h1>Return Router</h1>
+      <p>Turn a confusing fictional return situation into one next action, one responsible owner, and one evidence packet.</p>
+    </header>
+
+    <div class="boundary"><strong>Demonstration policy only</strong><span>This prototype does not describe any real retailer, seller, law, deadline, or entitlement.</span></div>
+
+    <section class="workspace">
+      <form aria-label="Return scenario">
+        <h2>What happened?</h2>
+        <fieldset><legend>Purchase channel</legend>
+          <label><input type="radio" name="channel" value="marketplace" checked> Third-party marketplace</label>
+          <label><input type="radio" name="channel" value="direct"> Direct retailer</label>
+        </fieldset>
+        <label>Issue
+          <select name="issue">
+            <option value="damaged">Arrived damaged</option>
+            <option value="wrong-item">Wrong item</option>
+            <option value="changed-mind">Changed mind</option>
+          </select>
+        </label>
+        <label>Days since delivery
+          <input name="days" type="number" min="0" max="365" value="5" inputmode="numeric">
+        </label>
+        <label>Seller response
+          <select name="response">
+            <option value="not-contacted">Not contacted</option>
+            <option value="responded">Responded</option>
+            <option value="unresponsive">No response</option>
+          </select>
+        </label>
+      </form>
+
+      <section id="route-output" class="output" aria-labelledby="route-title">
+        <p class="eyebrow">Recommended route</p>
+        <div class="title-row"><h2 id="route-title"><span id="status">Contact seller</span></h2><p>Owner <strong id="owner"></strong></p></div>
+        <p id="action" class="action"></p>
+        <dl id="facts" class="facts"></dl>
+        <div class="columns">
+          <section><h3>Handoff path</h3><ol id="path" class="path"></ol></section>
+          <section><h3>Evidence packet</h3><ul id="evidence" class="evidence"></ul></section>
+        </div>
+      </section>
+    </section>
+    <p id="announcement" class="sr-only" aria-live="polite"></p>
+
+    <aside><strong>Prototype boundary</strong><p>The router demonstrates information architecture and handoff clarity. A real product would need verified policy data, jurisdiction handling, secure evidence storage, escalation SLAs, and support-team validation.</p></aside>
+  </main>
+  <footer>Designed and engineered by <strong>Soroush Etemadfar</strong>.</footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>
