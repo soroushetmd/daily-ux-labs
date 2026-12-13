@@ -1,0 +1,6 @@
+id,document,issued_on,expires_on,submission_on,required
+D-101,Fictional identity record,2026-06-15,2028-06-14,2027-03-01,yes
+D-102,Fictional address record,2027-01-10,2027-03-20,2027-03-01,yes
+D-103,Fictional income summary,2026-01-01,2027-02-28,2027-03-01,yes
+D-104,Fictional consent page,,,2027-03-01,yes
+D-105,Fictional supporting letter,,,2027-03-01,no

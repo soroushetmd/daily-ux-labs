@@ -8,6 +8,7 @@ Each project starts with a focused user problem and includes a working prototype
 
 | Date | Project | Focus | Stack |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Evidence Freshness Desk](projects/2026-12-13-evidence-freshness-desk/) | Public-service UX · document timing clarity | C++17 · CSV · HTML · tests |
 | 2026-12-11 | [Marketplace Return Router](projects/2026-12-11-marketplace-return-router/) | Marketplace UX · explainable return handoffs | HTML · CSS · JavaScript · Node tests |
 | 2026-12-09 | [Human Override Ledger](projects/2026-12-09-human-override-ledger/) | Human–AI interaction · accountable review | Python · SQLite · JSON · HTML |
 | 2026-12-07 | [HUD Safe-Zone Lab](projects/2026-12-07-hud-safe-zone-lab/) | Game UX · adaptive HUD review | HTML · CSS · JavaScript · Node tests |
