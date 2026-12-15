@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review a mobile interface for one-handed reachability using an explainable demonstration model.">
+  <title>One-Hand Reach Lab — Soroush Etemadfar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to results</a>
+  <header class="site-header">
+    <p class="eyebrow">Daily UX Lab · Soroush Etemadfar</p>
+    <h1>One-Hand Reach Lab</h1>
+    <p class="lede">Stress-test a fictional service app across hand, grip, and target-size scenarios—then see which actions may demand a stretch or a grip change.</p>
+  </header>
+
+  <main>
+    <section class="controls" aria-labelledby="scenario-heading">
+      <div>
+        <p class="step">01 · Scenario</p>
+        <h2 id="scenario-heading">Set the interaction context</h2>
+      </div>
+      <fieldset>
+        <legend>Active hand</legend>
+        <div class="segmented">
+          <label><input type="radio" name="hand" value="left"> Left</label>
+          <label><input type="radio" name="hand" value="right" checked> Right</label>
+        </div>
+      </fieldset>
+      <label>Grip position
+        <select id="grip">
+          <option value="low">Low grip</option>
+          <option value="middle">Middle grip</option>
+        </select>
+      </label>
+      <label>Device profile
+        <select id="profile">
+          <option value="compact">Compact · 360 × 780</option>
+          <option value="large">Large · 430 × 932</option>
+        </select>
+      </label>
+      <label class="range-label" for="target-scale">Target scale <output id="scale-output" for="target-scale">100%</output>
+        <input id="target-scale" type="range" min="80" max="130" step="10" value="100">
+      </label>
+    </section>
+
+    <section class="workspace" aria-label="Reach review workspace">
+      <div class="preview-panel">
+        <div class="section-heading">
+          <div><p class="step">02 · Preview</p><h2>Try the layout</h2></div>
+          <div class="legend" aria-label="Reach zone legend"><span><i class="dot comfortable"></i> Comfortable</span><span><i class="dot stretch"></i> Stretch</span><span><i class="dot reposition"></i> Reposition</span></div>
+        </div>
+        <div class="phone-shell" id="phone-shell">
+          <div class="phone" id="phone" aria-label="Fictional mobile service interface">
+            <div class="status-bar" aria-hidden="true"><span>9:41</span><span>● ● ◒</span></div>
+            <div class="reach-field" aria-hidden="true"></div>
+            <button class="ui-action search" data-action="search">Search</button>
+            <button class="ui-action profile" data-action="profile" aria-label="Open profile">SE</button>
+            <div class="card" aria-hidden="true"><small>Next appointment</small><strong>Document review</strong><span>Today · 2:30 PM</span></div>
+            <button class="ui-action help" data-action="help">Help</button>
+            <button class="ui-action scan primary" data-action="scan">Scan document</button>
+            <nav aria-label="Preview navigation">
+              <button class="ui-action home" data-action="home">Home</button>
+              <button class="ui-action requests" data-action="requests">Requests</button>
+              <button class="ui-action saved" data-action="saved">Saved</button>
+            </nav>
+          </div>
+        </div>
+        <p class="model-note">Illustrative geometry, not a clinical or standards-compliance test. Use it to prompt design review, then validate with people and devices relevant to the product.</p>
+      </div>
+
+      <div class="results-panel" id="results" tabindex="-1">
+        <div class="section-heading"><div><p class="step">03 · Review</p><h2>Reachability report</h2></div></div>
+        <div class="summary" id="summary" aria-live="polite"></div>
+        <div class="result-list" id="result-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Designed and built by <strong>Soroush Etemadfar</strong>.</footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>

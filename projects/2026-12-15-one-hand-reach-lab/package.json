@@ -1,0 +1,10 @@
+{
+  "name": "one-hand-reach-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test engine.test.mjs",
+    "check": "node --check engine.mjs && node --check app.mjs"
+  }
+}
