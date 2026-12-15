@@ -1,0 +1,9 @@
+[project]
+name = "accessible-trend-narrator"
+version = "1.0.0"
+description = "Generate accessible, factual trend reports from small CSV series."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.unittest]
+start-directory = "."
